@@ -424,3 +424,12 @@ Check before committing:
 git status --short          # bridges/webtunnel must not appear
 git diff --cached | grep -iE "webtunnel|[0-9a-f]{40}" || echo "no bridge secrets staged"
 ```
+
+## License
+
+This project is licensed under the MIT License; see [LICENSE](LICENSE).
+
+The prebuilt `bin/webtunnel-client` binary is built from the Tor Project's
+WebTunnel pluggable transport (MIT, Copyright 2022 The Tor Project) and
+statically links `goptlib` (CC0 1.0). See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
