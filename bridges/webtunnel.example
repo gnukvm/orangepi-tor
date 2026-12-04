@@ -1,0 +1,7 @@
+# WebTunnel bridge lines.
+#
+# Copy this file to bridges/webtunnel and replace the placeholders with real
+# bridge lines. Never commit real bridge lines, fingerprints or bridge URLs.
+#
+# Format:
+# webtunnel [2001:db8::1]:443 <FINGERPRINT> url=https://example.com/path ver=0.0.7

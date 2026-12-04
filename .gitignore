@@ -1,0 +1,11 @@
+# IDE / local tooling
+.opencode/
+
+# Python
+__pycache__/
+*.pyc
+
+# WebTunnel bridge lines are secrets and must never be committed.
+# Provide your own bridges/webtunnel locally; see README.md.
+bridges/webtunnel
+bridges/*.local
